@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon carnet gourmand</title>
+<style>
+:root {
+    --cream: #f7f5ef;
+    --green: #354c3c;
+    --sage: #879681;
+    --ink: #292e29;
+    --muted: #777d73;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Georgia, serif;
+}
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #deded4;
+}
+.brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--green);
+    letter-spacing: .5px;
+}
+nav a {
+    margin-left: 24px;
+    color: var(--green);
+    text-decoration: none;
+    font: 14px Arial, sans-serif;
+}
+nav a:hover { text-decoration: underline; }
+.hero {
+    min-height: 440px;
+    padding: 90px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+      linear-gradient(90deg, rgba(28,43,32,.78), rgba(28,43,32,.18)),
+      url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1800&q=85")
+      center/cover;
+    color: white;
+}
+.hero .eyebrow {
+    font: 12px Arial, sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.hero h1 {
+    max-width: 650px;
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.05;
+    margin: 18px 0;
+    font-weight: normal;
+}
+.hero p {
+    max-width: 470px;
+    font: 17px/1.7 Arial, sans-serif;
+    color: #f1f0e9;
+}
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+.intro {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 55px;
+}
+.intro h2 {
+    font-size: 34px;
+    font-weight: normal;
+    color: var(--green);
+}
+.intro p {
+    font: 15px/1.8 Arial, sans-serif;
+    color: var(--muted);
+}
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid #d9dbd1;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+.section-title h2 {
+    font-size: 27px;
+    font-weight: normal;
+    color: var(--green);
+}
+.section-title span {
+    font: 12px Arial, sans-serif;
+    color: var(--muted);
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+.tile {
+    background: #e9eae1;
+    min-height: 180px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 5px;
+}
+.tile .number {
+    font: 12px Arial, sans-serif;
+    color: var(--sage);
+    letter-spacing: 2px;
+}
+.tile h3 {
+    color: var(--green);
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+.tile p {
+    font: 13px Arial, sans-serif;
+    color: var(--muted);
+    line-height: 1.5;
+}
+.note {
+    margin-top: 65px;
+    padding: 35px;
+    background: var(--green);
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+.note h2 {
+    font-size: 28px;
+    font-weight: normal;
+}
+.note p {
+    font: 14px/1.7 Arial, sans-serif;
+    color: #e1e7df;
+}
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #deded4;
+    color: var(--muted);
+    font: 12px Arial, sans-serif;
+}
+@media(max-width:600px) {
+    header { flex-direction: column; gap: 15px; }
+    nav a { margin: 0 8px; }
+    .hero { min-height: 390px; padding: 55px 8%; }
+    main { padding-top: 45px; }
+    .section-title { gap: 12px; flex-wrap: wrap; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="brand">Mon carnet gourmand</div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#collections">Collections</a>
+        <a href="#apropos">À propos</a>
+    </nav>
+</header>
+
+<section class="hero" id="accueil">
+    <div class="eyebrow">Cuisine · Inspiration · Plaisir</div>
+    <h1>Le plaisir de bien manger, tout simplement.</h1>
+    <p>
+        Un espace personnel consacré à la cuisine,
+        aux découvertes gourmandes et aux recettes
+        qui méritent d'être conservées.
+    </p>
+</section>
+
+<main>
+    <section class="intro">
+        <h2>Bienvenue dans mon univers culinaire</h2>
+        <p>
+            Des recettes du quotidien aux plats qui impressionnent,
+            des classiques revisités aux nouvelles découvertes.
+            Un carnet vivant qui évolue au fil des envies et des saisons.
+        </p>
+    </section>
+
+    <section id="collections">
+        <div class="section-title">
+            <h2>Explorer les collections</h2>
+            <span>UN UNIVERS À DÉCOUVRIR</span>
+        </div>
+
+        <div class="grid">
+            <div class="tile">
+                <div class="number">01</div>
+                <h3>Entrées & bouchées</h3>
+                <p>Pour commencer en beauté.</p>
+            </div>
+            <div class="tile">
+                <div class="number">02</div>
+                <h3>Plats principaux</h3>
+                <p>Des repas à partager.</p>
+            </div>
+            <div class="tile">
+                <div class="number">03</div>
+                <h3>Accompagnements</h3>
+                <p>Les petits détails qui changent tout.</p>
+            </div>
+            <div class="tile">
+                <div class="number">04</div>
+                <h3>Sauces & condiments</h3>
+                <p>Le secret des bonnes assiettes.</p>
+            </div>
+            <div class="tile">
+                <div class="number">05</div>
+                <h3>Pains & boulangerie</h3>
+                <p>Le plaisir du fait maison.</p>
+            </div>
+            <div class="tile">
+                <div class="number">06</div>
+                <h3>Desserts & douceurs</h3>
+                <p>Pour terminer sur une note sucrée.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="note" id="apropos">
+        <h2>Une passion qui se cuisine</h2>
+        <p>
+            Des idées, des essais, des découvertes et surtout
+            le plaisir de partager de bons repas.
+        </p>
+    </section>
+</main>
+
+<footer>
+    Mon carnet gourmand · Un projet personnel · 2026
+</footer>
+
+</body>
+</html>
